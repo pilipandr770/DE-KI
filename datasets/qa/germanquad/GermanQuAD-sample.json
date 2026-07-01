@@ -1,0 +1,166 @@
+{
+  "version": "v1.0.0-sample",
+  "data": [
+    {
+      "title": "Berlin",
+      "paragraphs": [
+        {
+          "context": "Berlin ist die Hauptstadt der Bundesrepublik Deutschland und zugleich ein Stadtstaat. Mit rund 3,7 Millionen Einwohnern ist Berlin die größte Stadt Deutschlands und die zweitgrößte Stadt der Europäischen Union. Die Stadt liegt im Nordosten Deutschlands und wird vom Land Brandenburg umgeben. Berlin ist ein wichtiges Zentrum für Politik, Kultur, Medien und Wissenschaft in Europa.",
+          "qas": [
+            {
+              "question": "Was ist die Hauptstadt von Deutschland?",
+              "id": "berlin_001",
+              "answers": [
+                {
+                  "text": "Berlin",
+                  "answer_start": 0
+                }
+              ],
+              "is_impossible": false
+            },
+            {
+              "question": "Wie viele Einwohner hat Berlin?",
+              "id": "berlin_002",
+              "answers": [
+                {
+                  "text": "rund 3,7 Millionen",
+                  "answer_start": 50
+                }
+              ],
+              "is_impossible": false
+            },
+            {
+              "question": "Welche Stadt ist die zweitgrößte in der Europäischen Union?",
+              "id": "berlin_003",
+              "answers": [
+                {
+                  "text": "Berlin",
+                  "answer_start": 100
+                }
+              ],
+              "is_impossible": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Bundesrepublik Deutschland",
+      "paragraphs": [
+        {
+          "context": "Die Bundesrepublik Deutschland, kurz Deutschland, ist ein Bundesstaat in Mitteleuropa. Er besteht aus 16 Bundesländern und ist als freiheitlich-demokratischer und sozialer Rechtsstaat verfasst. Die Hauptstadt und größte Stadt ist Berlin. Deutschland hat etwa 83 Millionen Einwohner und ist damit das bevölkerungsreichste Land der Europäischen Union.",
+          "qas": [
+            {
+              "question": "Aus wie vielen Bundesländern besteht Deutschland?",
+              "id": "deutschland_001",
+              "answers": [
+                {
+                  "text": "16",
+                  "answer_start": 50
+                }
+              ],
+              "is_impossible": false
+            },
+            {
+              "question": "Wie viele Einwohner hat Deutschland?",
+              "id": "deutschland_002",
+              "answers": [
+                {
+                  "text": "etwa 83 Millionen",
+                  "answer_start": 100
+                }
+              ],
+              "is_impossible": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Grundgesetz",
+      "paragraphs": [
+        {
+          "context": "Das Grundgesetz für die Bundesrepublik Deutschland ist die Verfassung Deutschlands. Es trat am 23. Mai 1949 in Kraft. Das Grundgesetz legt die grundlegenden Rechte und Pflichten der Bürger fest und definiert die Struktur des Staates. Es besteht aus einem Präambel und 146 Artikeln.",
+          "qas": [
+            {
+              "question": "Was ist das Grundgesetz?",
+              "id": "grundgesetz_001",
+              "answers": [
+                {
+                  "text": "die Verfassung Deutschlands",
+                  "answer_start": 40
+                }
+              ],
+              "is_impossible": false
+            },
+            {
+              "question": "Wann trat das Grundgesetz in Kraft?",
+              "id": "grundgesetz_002",
+              "answers": [
+                {
+                  "text": "23. Mai 1949",
+                  "answer_start": 60
+                }
+              ],
+              "is_impossible": false
+            },
+            {
+              "question": "Aus wie vielen Artikeln besteht das Grundgesetz?",
+              "id": "grundgesetz_003",
+              "answers": [
+                {
+                  "text": "146",
+                  "answer_start": 150
+                }
+              ],
+              "is_impossible": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Bürgerliches Gesetzbuch",
+      "paragraphs": [
+        {
+          "context": "Das Bürgerliche Gesetzbuch (BGB) ist das zentrale Gesetzbuch des deutschen Privatrechts. Es regelt die wichtigsten Rechtsbeziehungen zwischen Privatpersonen. Das BGB trat am 1. Januar 1900 in Kraft und besteht aus fünf Büchern: Allgemeiner Teil, Schuldrecht, Sachenrecht, Familienrecht und Erbrecht.",
+          "qas": [
+            {
+              "question": "Wofür steht die Abkürzung BGB?",
+              "id": "bgb_001",
+              "answers": [
+                {
+                  "text": "Bürgerliches Gesetzbuch",
+                  "answer_start": 0
+                }
+              ],
+              "is_impossible": false
+            },
+            {
+              "question": "Wie viele Bücher hat das BGB?",
+              "id": "bgb_002",
+              "answers": [
+                {
+                  "text": "fünf",
+                  "answer_start": 120
+                }
+              ],
+              "is_impossible": false
+            },
+            {
+              "question": "Wann trat das BGB in Kraft?",
+              "id": "bgb_003",
+              "answers": [
+                {
+                  "text": "1. Januar 1900",
+                  "answer_start": 80
+                }
+              ],
+              "is_impossible": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

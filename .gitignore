@@ -1,0 +1,72 @@
+# Ignore the gesetze subdirectory (it's a large git repo)
+/gesetze/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large processed data files (over 100MB - GitHub limit)
+/datasets/processed/pretraining_all.jsonl
+/datasets/processed/pretraining_train.jsonl
+/datasets/processed/pretraining_val.jsonl
+/datasets/processed/instruction_all.jsonl
+/datasets/processed/instruction_train.jsonl
+/datasets/processed/instruction_val.jsonl
+/datasets/processed/dataset_stats.json
+
+# Sample data files (keep these)
+!/datasets/processed/*.json
+!/datasets/processed/dataset_stats.json
+
+# Raw data files
+*.csv
+*.xml
+*.md
+
+# Models
+*.bin
+*.pt
+*.pth
+*.ckpt
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
